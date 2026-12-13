@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="540" viewBox="0 0 620 540" fill="none">
+  <g stroke="#718879" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" opacity=".17">
+    <!-- open journal with a few quiet writing lines -->
+    <path d="M64 123c28-14 57-13 84 2v91c-27-15-56-16-84-2v-91Z"/>
+    <path d="M148 125c27-15 56-16 84-2v91c-28-14-57-13-84 2v-91Z"/>
+    <path d="M78 147c17-7 34-7 51-1M78 164c17-7 34-7 51-1M78 181c17-7 34-7 51-1M162 146c17-7 34-7 51-1M162 163c17-7 34-7 51-1M162 180c17-7 34-7 51-1"/>
+    <!-- thought quote and soft reflection arc -->
+    <path d="M471 112c0-10 7-17 16-17 8 0 14 6 14 14 0 13-14 15-14 29M501 112c0-10 7-17 16-17 8 0 14 6 14 14 0 13-14 15-14 29"/>
+    <circle cx="487" cy="151" r="1.8"/><circle cx="517" cy="151" r="1.8"/>
+    <path d="M426 188c34 27 72 29 111 5 14-9 24-21 32-36M430 202c38 28 82 28 121 2"/>
+    <!-- pencil and a page-corner detail -->
+    <path d="m85 383 77-77 10 10-77 77-17 7 7-17Z"/>
+    <path d="m151 317 10 10M96 376l10 10M83 400l-7 7 10-3M173 302l13-13 10 10-13 13M174 339c23 7 39 21 48 43M181 359c10 4 18 11 23 20"/>
+    <path d="M410 382c23-20 54-25 83-13 28 12 44 38 43 67-2 36-33 62-69 59-28-2-51-20-59-45"/>
+    <path d="m400 450 9-5 5 10M450 408c12-8 27-9 40-3M449 425c17-10 37-9 53 2"/>
+    <path d="M275 88h37M293.5 69.5v37M280 75l27 27M307 75l-27 27"/>
+    <circle cx="328" cy="271" r="3"/><circle cx="39" cy="278" r="2"/><circle cx="584" cy="276" r="2"/>
+    <path d="M43 267v22M32 278h22M574 265v22M563 276h22"/>
+  </g>
+  <g stroke="#c28b5d" stroke-width="1.2" stroke-linecap="round" opacity=".2">
+    <path d="M343 420c13-9 26-9 39 0M351 432c9-6 17-6 26 0M244 281c11-8 22-8 33 0"/>
+    <circle cx="361" cy="395" r="4"/><circle cx="257" cy="303" r="3"/>
+  </g>
+</svg>

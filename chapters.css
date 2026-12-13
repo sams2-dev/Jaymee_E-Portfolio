@@ -1,0 +1,183 @@
+
+.chapter-showcase{--dot:rgba(120,95,60,.2);--bg:#fffdf7;--ink:#1f2a24;--green:#234536;--muted:#6b6a5f;--clay:#a0572f;
+ box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+.chapter-showcase *{box-sizing:border-box}
+
+.chapter-showcase .wrap{position:relative;max-width:1080px;margin:0 auto;padding:56px 24px 80px}
+.chapter-showcase .head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-bottom:40px;flex-wrap:wrap}
+.chapter-showcase h1{font:300 clamp(44px,7vw,76px)/1 Fraunces,serif;letter-spacing:-.02em;margin:0}
+.chapter-showcase h1 em{color:var(--green);font-weight:300;padding:0 .12em;margin-left:-.12em;background:linear-gradient(transparent 62%,rgba(255,214,90,.55) 62% 92%,transparent 92%)}
+.chapter-showcase .head p{position:relative;max-width:300px;margin:0;padding:20px 22px;background:#fff3a8;color:#4a4630;font:700 21px/1.15 Caveat,cursive;transform:rotate(2deg);box-shadow:0 10px 16px -10px rgba(0,0,0,.4)}
+.chapter-showcase .head p::before{content:"";position:absolute;top:-10px;left:50%;width:70px;height:20px;margin-left:-35px;background:rgba(240,150,170,.75);transform:rotate(-4deg)}
+.chapter-showcase .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.chapter-showcase .card{position:relative;display:flex;flex-direction:column;min-height:340px;overflow:hidden;border-radius:16px;
+ color:#26332c;text-decoration:none;border:1px solid rgba(60,40,20,.12);transition:transform .35s cubic-bezier(.3,1.5,.5,1),box-shadow .35s}
+.chapter-showcase .card:is(:hover,:active,:focus-visible),.chapter-showcase .card:focus-visible{transform:translateY(-6px);box-shadow:0 18px 30px -14px rgba(50,35,20,.35)}
+.chapter-showcase .card:focus-visible{outline:3px solid var(--clay);outline-offset:3px}
+.chapter-showcase .stage{position:relative;height:190px;flex:none}
+.chapter-showcase .txt{margin-top:auto;padding:0 64px 22px 22px;position:relative;z-index:2}
+.chapter-showcase .tag{font:700 19px Caveat,cursive;color:var(--clay)}
+.chapter-showcase h3{font:400 27px/1.1 Fraunces,serif;margin:2px 0 10px;letter-spacing:-.01em}
+.chapter-showcase .txt p{margin:0;font-size:12.5px;line-height:1.5;color:#6a6759}
+.chapter-showcase .go{position:absolute;right:20px;bottom:20px;width:34px;height:34px;border-radius:50%;border:1px solid rgba(38,51,44,.3);
+ display:grid;place-items:center;font-size:15px;z-index:3;transition:.3s}
+.chapter-showcase .card:is(:hover,:active,:focus-visible) .go{background:var(--clay);color:#fff;border-color:var(--clay);transform:rotate(45deg)}
+.chapter-showcase .wide{grid-column:span 2;flex-direction:row}
+.chapter-showcase .wide .stage{order:2;width:50%;height:auto}
+.chapter-showcase .wide .txt{order:1;flex:1;display:flex;flex-direction:column;justify-content:flex-end;padding-top:24px}
+
+/* 1 name badge */
+.chapter-showcase .c1{background:#fde6cf}
+.chapter-showcase .swing{position:absolute;left:50%;top:-8px;width:96px;margin-left:-48px;transform-origin:48px 0;transform:rotate(-3deg);transition:transform .5s}
+.chapter-showcase .card:is(:hover,:active,:focus-visible) .swing{animation:sway 1.3s ease-in-out infinite alternate}
+@keyframes sway{from{transform:rotate(-11deg)}to{transform:rotate(11deg)}}
+.chapter-showcase .strap{width:16px;height:46px;margin:0 auto;background:var(--clay);clip-path:polygon(0 0,100% 0,85% 100%,15% 100%)}
+.chapter-showcase .badge{width:96px;height:120px;background:#fff;border-radius:10px;border:1px solid #ddd3bf;box-shadow:0 6px 12px -6px rgba(0,0,0,.3);text-align:center;padding-top:10px}
+.chapter-showcase .hole{width:26px;height:6px;border-radius:4px;background:#d8cfbd;margin:0 auto 8px}
+.chapter-showcase .pic{width:42px;height:42px;margin:0 auto 6px;border-radius:50%;background:radial-gradient(circle at 50% 38%,#e8b79b 0 24%,transparent 25%),radial-gradient(ellipse at 50% 100%,#234536 0 52%,transparent 53%),#f2d9c4}
+.chapter-showcase .badge b{display:block;font:500 15px Fraunces,serif}
+.chapter-showcase .badge i{display:block;margin-top:4px;font:700 14px Caveat,cursive;color:var(--clay)}
+
+/* 2 worksheets */
+.chapter-showcase .c2{background:#fff0c4}
+.chapter-showcase .sheets{position:absolute;left:50%;top:30px;width:124px;height:140px;margin-left:-62px}
+.chapter-showcase .sheet{position:absolute;inset:0;background:#fff repeating-linear-gradient(transparent 0 19px,#d6e2ea 19px 20px);border:1px solid #e3d9c6;border-radius:3px;
+ box-shadow:0 3px 8px -3px rgba(0,0,0,.25);transition:transform .55s cubic-bezier(.3,1.6,.5,1)}
+.chapter-showcase .s1{transform:rotate(-5deg)}.chapter-showcase .s2{transform:rotate(3deg)}.chapter-showcase .s3{transform:rotate(-1deg);padding:14px}
+.chapter-showcase .s3 b{font:italic 400 44px/1 Fraunces,serif;color:#234536}
+.chapter-showcase .s3 span{position:absolute;right:12px;top:16px;font:700 30px Caveat,cursive;color:#c8402f;transform:rotate(-10deg)}
+.chapter-showcase .clip{position:absolute;left:14px;top:-10px;width:14px;height:34px;border:3px solid #8b8f93;border-radius:8px}
+.chapter-showcase .card:is(:hover,:active,:focus-visible) .s1{transform:translate(-48px,6px) rotate(-16deg)}
+.chapter-showcase .card:is(:hover,:active,:focus-visible) .s2{transform:translate(48px,6px) rotate(14deg)}
+.chapter-showcase .card:is(:hover,:active,:focus-visible) .s3{transform:translateY(-12px) rotate(0)}
+
+/* 3 chalkboard */
+.chapter-showcase .c3{background:#d6ebdf}
+.chapter-showcase .board{position:absolute;left:20px;right:20px;top:22px;height:132px;background:#2d4d3e;border:7px solid #b98a5a;border-radius:6px;
+ box-shadow:inset 0 0 18px rgba(0,0,0,.35);padding:10px 14px;color:#f4f1e6;font-family:Caveat,cursive}
+.chapter-showcase .board b{display:block;font-size:36px;line-height:1}
+.chapter-showcase .board span{display:block;font-size:21px;line-height:1.1;opacity:.9;margin-top:4px}
+.chapter-showcase .uline{display:block;height:3px;width:0;background:#f4f1e6;border-radius:3px;margin-top:6px;transition:width .7s ease;opacity:.85}
+.chapter-showcase .card:is(:hover,:active,:focus-visible) .uline{width:70%}
+.chapter-showcase .chalk{position:absolute;right:30px;bottom:14px;width:40px;height:10px;border-radius:3px;background:#fff;transform:rotate(-8deg);transition:transform .6s cubic-bezier(.3,1.5,.5,1)}
+.chapter-showcase .card:is(:hover,:active,:focus-visible) .chalk{transform:translate(-120px,-4px) rotate(-24deg)}
+
+/* 4 corkboard */
+.chapter-showcase .c4{background:#dbe6f6}
+.chapter-showcase .cork{position:absolute;inset:16px 16px 0;border-radius:8px 8px 0 0;border:5px solid #b98a5a;border-bottom:0;
+ background:radial-gradient(#b58553 1px,transparent 1.5px) 0 0/9px 9px,#c99c6b}
+.chapter-showcase .polaroid{position:absolute;left:18%;top:20px;width:92px;padding:6px 6px 22px;background:#fff;box-shadow:0 6px 10px -4px rgba(0,0,0,.4);
+ transform:rotate(-6deg);transition:transform .5s cubic-bezier(.3,1.6,.5,1)}
+.chapter-showcase .photo{height:70px;background:radial-gradient(circle at 30% 60%,#f0c9a8 0 9px,transparent 10px),radial-gradient(circle at 62% 55%,#e9b48f 0 10px,transparent 11px),linear-gradient(#d98c6a,#6b4a46)}
+.chapter-showcase .pin{position:absolute;left:50%;top:-6px;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:#c8402f;box-shadow:0 2px 3px rgba(0,0,0,.4)}
+.chapter-showcase .sticky{position:absolute;right:14%;top:44px;width:62px;height:62px;background:#ffe27a;transform:rotate(8deg);padding:8px;font:700 20px/1 Caveat,cursive;
+ box-shadow:0 4px 8px -3px rgba(0,0,0,.4);transition:transform .5s cubic-bezier(.3,1.6,.5,1)}
+.chapter-showcase .card:is(:hover,:active,:focus-visible) .polaroid{transform:translateY(-8px) rotate(3deg) scale(1.08)}
+.chapter-showcase .card:is(:hover,:active,:focus-visible) .sticky{transform:translate(6px,6px) rotate(-6deg)}
+
+/* 5 notebook */
+.chapter-showcase .c5{background:#fbe0cc}
+.chapter-showcase .paper{position:absolute;inset:26px 26px 26px 36px;background:#fffef8 repeating-linear-gradient(transparent 0 25px,#bcd3dc 25px 26px) 0 8px;
+ border-radius:4px;box-shadow:0 8px 14px -8px rgba(0,0,0,.35);overflow:hidden;padding:8px 14px 0 30px;font:500 21px/26px Caveat,cursive;color:#2f4a6b}
+.chapter-showcase .paper::before{content:"";position:absolute;left:22px;top:0;bottom:0;width:1px;background:#e9a8a0}
+.chapter-showcase .paper b{color:var(--clay);font-size:26px}
+.chapter-showcase .rings{position:absolute;left:24px;top:30px;bottom:30px;width:26px;z-index:2;background:radial-gradient(circle at 13px 13px,#7d8388 4px,transparent 5px) 0 0/26px 30px repeat-y}
+.chapter-showcase .curl{position:absolute;right:0;bottom:0;width:0;height:0;background:linear-gradient(to top left,#fbe0cc 50%,#dccba5 50%);box-shadow:-3px -3px 6px rgba(0,0,0,.15);transition:.45s cubic-bezier(.3,1.4,.5,1)}
+.chapter-showcase .card:is(:hover,:active,:focus-visible) .curl{width:58px;height:58px}
+.chapter-showcase .pencil{position:absolute;right:30px;bottom:42px;width:84px;height:11px;transform:rotate(-30deg);background:linear-gradient(90deg,#e58f8f 0 10%,#f2c14e 10% 80%,#f0d9b5 80% 88%,#333 88%);clip-path:polygon(0 0,90% 0,100% 50%,90% 100%,0 100%)}
+.chapter-showcase .card:is(:hover,:active,:focus-visible) .pencil{animation:write .7s ease-in-out infinite}
+@keyframes write{50%{transform:rotate(-30deg) translate(-16px,3px)}}
+
+/* 6 alarm clock */
+.chapter-showcase .c6{background:#eadcf3}
+.chapter-showcase .stage6{display:grid;place-items:center}
+.chapter-showcase .clock{position:relative;width:132px;height:132px;margin-top:6px}
+.chapter-showcase .face{position:absolute;inset:0;border-radius:50%;background:#fff;border:8px solid var(--clay);box-shadow:0 8px 14px -8px rgba(0,0,0,.4)}
+.chapter-showcase .face::before{content:"";position:absolute;inset:4px;border-radius:50%;background:repeating-conic-gradient(#26332c 0 1.5deg,transparent 1.5deg 30deg);
+ -webkit-mask:radial-gradient(circle,transparent 62%,#000 63%);mask:radial-gradient(circle,transparent 62%,#000 63%)}
+.chapter-showcase .bell{position:absolute;top:-10px;width:44px;height:22px;border-radius:22px 22px 0 0;background:var(--clay)}
+.chapter-showcase .bl{left:-6px;transform:rotate(-38deg)}.chapter-showcase .br{right:-6px;transform:rotate(38deg)}
+.chapter-showcase .hand{position:absolute;left:50%;bottom:50%;transform-origin:50% 100%;border-radius:3px;background:#26332c;transition:transform 1.6s cubic-bezier(.6,0,.3,1)}
+.chapter-showcase .hh{width:5px;height:32px;margin-left:-2.5px;transform:rotate(300deg)}
+.chapter-showcase .mh{width:3px;height:46px;margin-left:-1.5px;transform:rotate(60deg)}
+.chapter-showcase .dot{position:absolute;left:50%;top:50%;width:11px;height:11px;margin:-5.5px;border-radius:50%;background:var(--clay)}
+.chapter-showcase .card:is(:hover,:active,:focus-visible) .mh{transform:rotate(-660deg)}
+.chapter-showcase .card:is(:hover,:active,:focus-visible) .hh{transform:rotate(240deg)}
+.chapter-showcase .card:is(:hover,:active,:focus-visible) .clock{animation:ring .18s linear 6 .1s}
+@keyframes ring{25%{transform:rotate(-3deg)}75%{transform:rotate(3deg)}}
+
+/* clipboard (field study) */
+.chapter-showcase .cb{position:absolute;left:50%;top:24px;width:116px;height:148px;margin-left:-58px;background:#b98a5a;border-radius:8px;box-shadow:0 8px 14px -8px rgba(0,0,0,.45);transform:rotate(-3deg);transition:transform .5s cubic-bezier(.3,1.6,.5,1)}
+.chapter-showcase .card:is(:hover,:active,:focus-visible) .cb{transform:rotate(2deg) scale(1.05)}
+.chapter-showcase .cbclip{position:absolute;left:50%;top:-8px;width:48px;height:20px;margin-left:-24px;background:#9aa0a6;border-radius:5px;z-index:2;box-shadow:inset 0 -3px 0 rgba(0,0,0,.18)}
+.chapter-showcase .cbp{position:absolute;inset:16px 8px 8px;background:#fff;border-radius:2px;padding:10px 8px}
+.chapter-showcase .cbp b{display:block;font:700 19px/22px Caveat,cursive;color:var(--clay);margin-bottom:2px}
+.chapter-showcase .row{display:flex;align-items:center;gap:7px;height:26px}
+.chapter-showcase .row i{position:relative;flex:none;width:14px;height:14px;border:2px solid #234536;border-radius:3px}
+.chapter-showcase .row i::after{content:"✓";position:absolute;left:0;top:-8px;font:700 22px Caveat,cursive;color:#c8402f;transform:scale(0);transition:transform .3s cubic-bezier(.3,2,.5,1)}
+.chapter-showcase .row u{flex:1;height:5px;border-radius:3px;background:#d6e2ea}
+.chapter-showcase .card:is(:hover,:active,:focus-visible) .row i::after{transform:scale(1)}
+.chapter-showcase .row:nth-of-type(1) i::after{transition-delay:.2s}.chapter-showcase .row:nth-of-type(2) i::after{transition-delay:.5s}.chapter-showcase .row:nth-of-type(3) i::after{transition-delay:.8s}
+.chapter-showcase .lens{position:absolute;right:-20px;bottom:-12px;width:46px;height:46px;border:6px solid #234536;border-radius:50%;background:rgba(255,255,255,.35);z-index:3}
+.chapter-showcase .lens::after{content:"";position:absolute;left:32px;top:34px;width:8px;height:24px;background:#234536;border-radius:4px;transform:rotate(-45deg);transform-origin:top}
+.chapter-showcase .card:is(:hover,:active,:focus-visible) .lens{animation:scan 2.4s ease-in-out infinite alternate}
+@keyframes scan{to{transform:translate(-62px,-84px)}}
+/* extra play */
+
+.dd{position:absolute;pointer-events:none;animation:bob 4.5s ease-in-out infinite alternate}
+.chapter-showcase .d1{left:-6px;top:30px;width:44px}.chapter-showcase .d2{left:42%;top:118px;width:90px;animation-delay:.8s}.chapter-showcase .d3{right:34%;top:34px;width:54px;animation-delay:1.4s}.chapter-showcase .d4{left:calc(100% - 120px);top:200px;width:70px;animation-delay:.4s}
+@keyframes bob{from{transform:translateY(0) rotate(-6deg)}to{transform:translateY(-12px) rotate(8deg)}}
+.chapter-showcase .ruler{position:relative;height:34px;margin:0 0 26px;border-radius:4px;transform:rotate(-.4deg);box-shadow:0 5px 10px -6px rgba(0,0,0,.4);
+ background:repeating-linear-gradient(90deg,#6b4e16 0 1.5px,transparent 1.5px 60px) bottom/100% 16px no-repeat,repeating-linear-gradient(90deg,#6b4e16 0 1.5px,transparent 1.5px 12px) bottom/100% 9px no-repeat,#f4cf6a}
+.chapter-showcase .ruler span{position:absolute;left:14px;top:2px;font:700 19px Caveat,cursive;color:#6b4e16}
+.chapter-showcase .card::before{content:"";position:absolute;left:-24px;top:14px;width:84px;height:22px;transform:rotate(-38deg);z-index:4;background:rgba(240,150,170,.78);box-shadow:0 2px 3px rgba(0,0,0,.12)}
+.chapter-showcase .c2::before{background:rgba(255,214,90,.85)}.chapter-showcase .c3::before{background:rgba(120,190,200,.8)}.chapter-showcase .c4::before{background:rgba(160,140,220,.7)}.chapter-showcase .c5::before{background:rgba(110,190,140,.75)}.chapter-showcase .c6::before{background:rgba(250,170,110,.8)}
+.chapter-showcase .card::after{content:"";position:absolute;inset:8px;border:1.5px dashed rgba(38,51,44,.2);border-radius:10px;pointer-events:none;z-index:1}
+.chapter-showcase .c1{transform:rotate(-1.4deg)}.chapter-showcase .c2{transform:rotate(1deg)}.chapter-showcase .c3{transform:rotate(-.8deg)}.chapter-showcase .c4{transform:rotate(1.4deg)}.chapter-showcase .c5{transform:rotate(-.6deg)}.chapter-showcase .c6{transform:rotate(.8deg)}
+.chapter-showcase .stage::before,.chapter-showcase .stage::after{position:absolute;pointer-events:none;animation:tw 2.6s ease-in-out infinite;z-index:3}
+.chapter-showcase .stage::before{content:"✦";left:34px;top:4px;font-size:18px;color:#e0a458}
+.chapter-showcase .stage::after{content:"✧";right:12px;top:4px;font-size:24px;color:#c8402f;opacity:.7;animation-delay:.9s}
+@keyframes tw{50%{transform:scale(1.5) rotate(25deg);opacity:.35}}
+.chapter-showcase .card h3::after{content:"✦";display:inline-block;margin-left:6px;font-size:.55em;color:var(--clay);vertical-align:middle;transform:scale(0) rotate(-90deg);transition:transform .45s cubic-bezier(.3,1.8,.5,1)}
+.chapter-showcase .card:is(:hover,:active,:focus-visible) h3::after{transform:scale(1) rotate(0)}
+@media (max-width:900px){.chapter-showcase .dd{display:none}}
+@media (max-width:1000px){.chapter-showcase .grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.chapter-showcase .grid{grid-template-columns:1fr}.chapter-showcase .wide{grid-column:auto;flex-direction:column}
+ .chapter-showcase .wide .stage{order:0;width:100%;height:200px}.chapter-showcase .wide .txt{width:auto;padding-top:0}}
+@media (prefers-reduced-motion:reduce){.chapter-showcase *,.chapter-showcase *::before,.chapter-showcase *::after{animation:none!important;transition-duration:.01ms!important}}
+
+.chapter-showcase{background:radial-gradient(rgba(120,95,60,.2) 1.4px,transparent 1.6px) 0 0/22px 22px,var(--bg);border-radius:20px;padding:1px clamp(16px,3vw,34px);overflow:hidden}
+.chapter-showcase .wrap{max-width:1080px;padding:42px 0 48px}
+.chapter-showcase .head{margin-bottom:28px}
+.chapter-showcase .head p{max-width:330px}
+.chapter-showcase .grid{gap:16px}
+.chapter-showcase .card{min-height:300px}
+.chapter-showcase .wide{min-height:270px}
+.chapter-showcase .card:is(:hover,:active,:focus-visible) .swing{animation:sway 1.3s ease-in-out infinite alternate}
+.chapter-showcase .card:is(:hover,:active,:focus-visible) .pencil{animation:write .7s ease-in-out infinite}
+.chapter-showcase .card:is(:hover,:active,:focus-visible) .clock{animation:ring .18s linear 6 .1s}
+.chapter-showcase .card:is(:hover,:active,:focus-visible) .lens{animation:scan 2.4s ease-in-out infinite alternate}
+.chapter-showcase .card:is(:hover,:active,:focus-visible) .row i::after{transform:scale(1)}
+.chapter-showcase .card:is(:hover,:active,:focus-visible) h3::after{transform:scale(1) rotate(0)}
+@media(max-width:680px){.chapter-showcase{padding:1px 16px}.chapter-showcase .wrap{padding:32px 0}.chapter-showcase .head p{font-size:19px}.chapter-showcase .card{min-height:275px}.chapter-showcase .wide{min-height:270px}}
+@media(prefers-reduced-motion:reduce){.chapter-showcase .card:is(:hover,:active,:focus-visible) .swing,.chapter-showcase .card:is(:hover,:active,:focus-visible) .pencil,.chapter-showcase .card:is(:hover,:active,:focus-visible) .clock,.chapter-showcase .card:is(:hover,:active,:focus-visible) .lens{animation:none}}
+
+/* Dotted paper spans the portfolio; cards start in a calm neutral and reveal their chapter colors on interaction. */
+body{background-color:var(--paper);background-image:radial-gradient(rgba(120,95,60,.14) .9px,transparent 1.25px);background-size:24px 24px;background-attachment:fixed}
+.chapter-showcase{width:100%;max-width:100%;background:transparent;border-radius:0;padding:0;overflow:visible}
+.chapter-showcase .wrap{width:100%;max-width:1080px;padding:34px 0 42px}
+.chapter-showcase .head{gap:26px;margin-bottom:26px}
+.chapter-showcase h1{font-size:clamp(40px,5.4vw,66px);line-height:1.04}
+.chapter-showcase .head p{max-width:320px}
+.chapter-showcase .grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.chapter-showcase .card{min-width:0;min-height:320px;background:#f3f0e8;border-color:rgba(68,64,53,.17);box-shadow:0 5px 14px rgba(48,43,34,.035);transition:background-color .28s ease,border-color .28s ease,transform .35s cubic-bezier(.3,1.5,.5,1),box-shadow .35s}
+.chapter-showcase .wide{min-height:275px}
+.chapter-showcase .c1:is(:hover,:active,:focus-visible){background:#f6d2b6;border-color:#da9b6c;box-shadow:0 14px 30px rgba(187,119,69,.2)}
+.chapter-showcase .c2:is(:hover,:active,:focus-visible){background:#f5e09b;border-color:#d4b750;box-shadow:0 14px 30px rgba(174,143,43,.2)}
+.chapter-showcase .c3:is(:hover,:active,:focus-visible){background:#cce3d2;border-color:#82ad91;box-shadow:0 14px 30px rgba(66,124,83,.18)}
+.chapter-showcase .c4:is(:hover,:active,:focus-visible){background:#cedcf0;border-color:#8ca8cd;box-shadow:0 14px 30px rgba(82,116,168,.19)}
+.chapter-showcase .c5:is(:hover,:active,:focus-visible){background:#f2c8ad;border-color:#d68c63;box-shadow:0 14px 30px rgba(178,101,61,.19)}
+.chapter-showcase .c6:is(:hover,:active,:focus-visible){background:#dfd0eb;border-color:#aa8ec5;box-shadow:0 14px 30px rgba(119,84,154,.18)}
+@media(max-width:1000px){.chapter-showcase .grid{grid-template-columns:repeat(2,minmax(0,1fr))}.chapter-showcase .card{min-height:315px}}
+@media(max-width:680px){.chapter-showcase .wrap{padding:26px 0 34px}.chapter-showcase .head{align-items:flex-start;gap:18px}.chapter-showcase h1{font-size:clamp(38px,9vw,56px)}.chapter-showcase .head p{max-width:min(300px,90%);margin-left:auto}.chapter-showcase .grid{grid-template-columns:minmax(0,1fr);gap:12px}.chapter-showcase .card,.chapter-showcase .wide{min-height:330px}.chapter-showcase .wide{flex-direction:column}.chapter-showcase .wide .stage{order:0;width:100%;height:190px}.chapter-showcase .wide .txt{width:auto;padding-top:0}}
+@media(max-width:380px){.chapter-showcase .head p{font-size:17px;padding:16px}.chapter-showcase .card,.chapter-showcase .wide{min-height:315px}.chapter-showcase .stage{height:175px}}
