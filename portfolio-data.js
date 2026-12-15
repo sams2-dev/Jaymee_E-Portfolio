@@ -72,6 +72,12 @@ window.PORTFOLIO_EPISODES = [
     "pdf": "Fs 1 Episodes/Abogado_FS1 Ep. 12.pdf"
   },
   {
+    "number": 13,
+    "title": "Assessment OF Learning (Summative Assessment)",
+    "reflection": "Observing different subjects helped me see that assessment looks different across disciplines — performance‑based tasks in PE, written tests in academic subjects, creative projects in MAPEH, and practical applications in TLE. There is no single \"right way\" to measure learning; instead, assessments should match what students actually need to know and be able to do.\n\nThis realization encourages me to design fair, varied assessments that truly reflect my students’ growth — not just what they can memorize, but what they understand and can apply. Clear rubrics and aligned tasks will ensure every student is assessed fairly and meaningfully.",
+    "pdf": "Fs 1 Episodes/Abogado_FS1 Ep. 13.pdf"
+  },
+  {
     "number": 14,
     "title": "Knowing the Quality Teacher: The Teacher as a Person and as a Professional",
     "reflection": "I find myself thinking about what it truly takes to become a quality teacher not just having teaching skills on paper, but showing up each day as both a grounded person and a committed professional. Ma'am Christine Olila made those qualities real to me: she carries herself with dignity, stays calm and determined when a technical glitch interrupts a presentation, respects students' ideas with humility, and explains lessons clearly while connecting them to real life. Seeing how those personal traits pair with professional competencies—like mastering content, planning lessons well, keeping a safe classroom, and serving beyond what is required shows how deeply a teacher shapes students' growth.\n\nLooking at myself as a student teacher, I see pieces of determination, humility, and willingness to work with others already growing in me, just as a patient teacher once helped me push through my own struggles in a hard subject without fear of making mistakes. I know I still have plenty to learn as I finish my training, earn my degree and license, and build stronger mastery of content and classroom management. As a future Physical Education teacher, I want to carry that same calm patience, honesty, and steady effort into my classes so my students feel safe to try, grow, and keep moving forward.",
